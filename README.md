@@ -757,6 +757,7 @@ Communicate clearly <br>
   - [Z-lib.org](https://z-lib.org) - Seized by FBI and DoJ. No longer works
 
 ## Finance
+- [asc842-ifrs16-lease-cli](https://github.com/hanzili/asc842-ifrs16-lease-cli) - Zero-dependency offline Node.js CLI and ESM library for FASB ASC 842 & IFRS 16 lease amortization, 5-criteria classification, footnote disclosures, and balanced journal entries.
 - [Firefly III:](https://github.com/firefly-iii/firefly-iii) - a personal finances manager
 - [Maybe](https://github.com/maybe-finance/maybe) - Personal finance and wealth management app 
 - [OpenBBTerminal](https://github.com/OpenBB-finance/OpenBBTerminal) - Investment Research for Everyone, Anywhere.
