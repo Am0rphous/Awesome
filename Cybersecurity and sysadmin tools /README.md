@@ -364,6 +364,7 @@ bro / zeek
   - [openbenchmarking.org](https://openbenchmarking.org) - Storage of Phoronix Test Suite benchmark result data (including optional system logs, etc).
   - [Phoronix Test Suite on Github](https://github.com/phoronix-test-suite/phoronix-test-suite) - The Phoronix Test Suite open-source, cross-platform automated testing/benchmarking software.
   - [The Stress Terminal UI: s-tui](https://amanusk.github.io/s-tui/)
+- [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) - Bash script that benchmarks a Linux VPS or server in about a minute: sysbench CPU and memory, plus fio 4k random read and write IOPS.
 
 ## Cloud
 - [Awesome Azure Architecture](https://github.com/lukemurraynz/awesome-azure-architecture) - AWESOME-Azure-Architecture.
