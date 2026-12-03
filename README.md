@@ -132,6 +132,7 @@ Communicate clearly <br>
 | - | - |
 | [Awesome Cyber Security University](https://github.com/brootware/awesome-cyber-security-university) | 🎓 Because Education should be free. Contributions welcome! 🕵️ |
 |[Awesome DevSecOps](https://github.com/devsecops/awesome-devsecops) | An authoritative list of awesome devsecops tools with the help from community experiments and contributions.|
+| [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) | Curated resources for embodied AI and robotics, including simulators, datasets, benchmarks, and hardware. |
 | [Awesome Humane Tech](https://github.com/humanetech-community/awesome-humane-tech)| Promoting Solutions that Improve Wellbeing, Freedom and Society |
 | [Awesome Indexed](https://awesome-indexed.mathew-davies.co.uk)|Awesome Indexed|
 | [Awesome Industrial Control System Security](https://github.com/hslatman/awesome-industrial-control-system-security) | A curated list of resources related to Industrial Control System (ICS) security.|
