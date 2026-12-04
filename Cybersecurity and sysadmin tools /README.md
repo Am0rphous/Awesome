@@ -626,8 +626,20 @@ lsscsi                          #Print SCSI Devices Info
   tar -xf wazuh-4.14.11.ova
   qemu-img convert -f vmdk -O qcow2 wazuh-4.14.11-disk-1.vmdk wazuh.qcow2
 
-  # import qcow2 disk in kvm
-  # boot vm
+  # Starting gives black screen with blinking cursor.
+  # Import qcow2 disk in kvm -> click on "SATA Disk 1" on VM settings and update the XML config:
+  Change from 'vda' -> 'sda'
+  Change from 'virtio' -> 'sata'
+  Change address type to this line:  <address type="drive" controller="0" bus="0" target="0" unit="0"/>
+  
+  # or copy the below:
+    <target dev="sda" bus="sata"/>
+    <alias name="sata0-0-0"/>
+    <address type="drive" controller="0" bus="0" target="0" unit="0"/>
+  </disk>
+
+  
+  # boot vm and change these settings after logging in with username/password from the screen
   nano /etc/systemd/network/20-eth0.network
     [Match]
     Name=eth0
