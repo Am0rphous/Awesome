@@ -623,8 +623,8 @@ lsscsi                          #Print SCSI Devices Info
   # Amazon Linux. Uses yum/dnf package manager
   # https://documentation.wazuh.com/current/deployment-options/virtual-machine/virtual-machine.html
   wget https://packages.wazuh.com/4.x/vm/wazuh-4.14.10.ova
-  tar -xf ova
-  qemu-ing convert -f vmdk -O qcow ..
+  tar -xf wazuh-4.14.11.ova
+  qemu-img convert -f vmdk -O qcow2 wazuh-4.14.11-disk-1.vmdk wazuh.qcow2
 
   # import qcow2 disk in kvm
   # boot vm
