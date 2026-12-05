@@ -1666,7 +1666,8 @@ upstream_recursive_servers:
 
    #### Security
    - [Falco](https://github.com/falcosecurity/falco) - Free, open source EDR for Linux.
-     - Nice tutorial: https://www.devopsschool.com/tutorials/falcosidekick-on-ubuntu-complete-installation-configuration-alert-forwarding-and-troubleshooting-tutorial/
+   - Follow this: https://falco.org/docs/setup/packages/
+     - Another tutorial for bigger setup with Falcosidekick + Falcosidekick-UI: https://www.devopsschool.com/tutorials/falcosidekick-on-ubuntu-complete-installation-configuration-alert-forwarding-and-troubleshooting-tutorial/
      ```shell
      sudo mkdir /var/log/falco         # creates log folder
      touch /var/log/falco/falco.log    # creates empty log file
