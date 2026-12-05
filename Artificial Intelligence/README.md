@@ -177,6 +177,7 @@ _Convolutional neural networks power image recognition and computer vision tasks
 - [ChatRWVK](https://github.com/BlinkDL/ChatRWVK)
 - [EdgeGPT](https://github.com/acheong08/EdgeGPT) - Reverse engineered API of Microsoft's Bing Chat AI
 - [FastChat](https://github.com/lm-sys/FastChat) - The release repo for "Vicuna: An Open Chatbot Impressing GPT-4"
+- [Free LLM API Hub](https://freellmapihub.com) - Open dataset (MIT) of LLM APIs with a free tier or trial credits: limits, whether a card or phone is needed, and the date each entry was checked
 - [Gpt4all](https://github.com/nomic-ai/gpt4all) - gpt4all: a chatbot trained on a massive collection of clean assistant data including code, stories and dialogue.
   - [Gpt4all.cpp](https://github.com/zanussbaum/gpt4all.cpp) - Locally run an Assistant-Tuned Chat-Style LLM
 - [Gpt4free](https://github.com/xtekky/gpt4free) - decentralising the Ai Industry, just some language model api's...
