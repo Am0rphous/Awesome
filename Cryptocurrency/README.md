@@ -87,6 +87,7 @@
 ## Privacy
 - [Conceal Network](https://conceal.network/)
   - [Conceal Desktop (GUI)](https://github.com/ConcealNetwork/conceal-desktop)
+- [XMRList](https://xmrlist.com/) - Hand-reviewed directory of businesses and services that accept Monero (XMR), with KYC policy and Tor address per listing.
 
 ## Programming
 - Solidity - "_Solidity is an object-oriented programming language for writing smart contracts. It is used for implementing smart contracts on various blockchain platforms, most notably, Ethereum. - [Wikipedia](https://en.wikipedia.org/wiki/Solidity)"
