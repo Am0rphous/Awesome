@@ -162,8 +162,6 @@ Considering key questions:
 
 ## Windows
 - Can i make Linux feel like Windows? Ofc try [Wubuntu](https://www.wubuntu.org/): _"Linux with Windows appearance, without any hardware restrictions."_ Or try [ReactOS](https://reactos.org/) which _"is a free and open-source operating system that looks like Windows and is able to run both Windows software and drivers."_
-- Windows 7 - **Never** use as a desktop.
-  - [https://archive.org/details/windows7homepremiumsp132bit]((https://archive.org/details/windows7homepremiumsp132bit)) 32-bit
 - Windows 10 - https://www.techworm.net/2023/08/download-tiny10-iso-pc-windows-10.html
   - [Don't use Windows 10 - It's a privacy nightmare](https://www.privacytools.io/operating-systems/#win10)
   - Lightweight w10 resources
@@ -176,7 +174,17 @@ Considering key questions:
 - Windows 11
   - [https://www.microsoft.com/en-us/software-download/windows11](https://www.microsoft.com/en-us/software-download/windows11) - "To create a local account in Windows 11, during the setup process, you can use the command prompt by pressing Shift + F10 and typing "oobe\bypassnro" to bypass the Microsoft account requirement. Alternatively, you can disconnect from the internet when prompted, which will allow you to select the option for a local account."
   - [Tiny11builder](https://github.com/ntdevlabs/tiny11builder) - Scripts to build a trimmed-down Windows 11 image.
-
+- **Old**
+  - Windows 7 - [https://archive.org/details/windows7homepremiumsp132bit]((https://archive.org/details/windows7homepremiumsp132bit)) 32-bit
+    ```shell
+    4DP6C-4DHJF-DV93V-7QV6D-X9D4P   # Agreement Number: 1203770699
+    ```
+  - [Windows XP 64-bit](https://archive.org/details/windowsxpprox64english)
+    ```shell
+    B2RBK-7KPT9-4JP6X-QQFWM-PJD6G
+    B4H49-B299F-DMXM4-73QC4-J67H3   # Windows XP Professional
+    ```
+    
 - **Gaming**: If you're not gonna download and daily drive the os, but only gonna game try [AtlasOS](https://github.com/Atlas-OS/Atlas) - _An open source modification of the Windows 10 operating system, designed to optimize performance, and latency._
     - [https://archive.org/details/atlasos-20h2](https://archive.org/details/atlasos-20h2)
 - Tools
@@ -381,7 +389,6 @@ distribution into a Live Kit (formely known as Live CD).
   - [Old Ubuntu Releases](https://old-releases.ubuntu.com/releases/)
   - [osboxes.org/virtualbox-images/](https://www.osboxes.org/virtualbox-images/) - Download VDI images for VirtualBox
   - [kraxel.org/repos/images/](https://www.kraxel.org/repos/images/) - Qemu images from 2019, for centos 7, 8 and fedora 30, 31 and 33.
-  - [Windows XP 64-bit](https://archive.org/details/windowsxpprox64english) - Serial `B2RBK-7KPT9-4JP6X-QQFWM-PJD6G `
 
 ## Utilities
 - [Netgear Unbrick Utility](https://github.com/jclehner/nmrpflash)
