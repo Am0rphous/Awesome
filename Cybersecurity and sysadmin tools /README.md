@@ -1290,15 +1290,24 @@ upstream_recursive_servers:
     sudo dkms install -m lkrg -v 1.0.1
     
     sudo dkms status
-    sudo systemctl start lkrg
-    sudo systemctl enable lkrg
-    sudo systemctl status lkrg
+    sudo systemctl start lkrg \
+     sudo systemctl enable lkrg \
+     sudo systemctl status lkrg \
+
+    sudo sysctl -a | grep lkrg              # list running config
+    sudo nano /etc/sysctl.d/01-lkrg.conf
+     lkrg.profile_enforce = 0               # Prohibits kernel panic = prefer uptime & post mortem analysis
+     lkrg.hide = 1                          # hides lkrg from displaying when e.g. listing modules "lsmod|grep lkrg"
+    sudo sysctl --system                    # Enable config
+      sudo sysctl lkrg.profile_enforce      # if you want to verify. Should be 0
+      sudo sysctl lkrg.hide                 # if you want to verify. Should be 1
+
     
     #sudo modprobe -v lkrg
-    #nano /etc/systemd/system/lkrg.service
+    # Service path:  /etc/systemd/system/lkrg.service
     #/var/lib/dkms/lkrg/0.9.9/source/dkms.conf
 
-    # Build manually - dont use this method, use "dkms"
+    # How to build manually - but you would prefer to use "dkms"
     sudo apt update -y
     git clone https://github.com/lkrg-org/lkrg
     cd lkrg
