@@ -1269,22 +1269,25 @@ upstream_recursive_servers:
     - https://www.openwall.com/presentations/OSTconf2020-LKRG-In-A-Nutshell/
     - https://www.whonix.org/wiki/Linux_Kernel_Runtime_Guard_LKRG
     ```shell
+    # ubuntu/debian
+    sudo apt-get install make gcc gawk libelf-dev linux-headers-$(uname -r)
+    
     wget https://www.openwall.com/signatures/openwall-offline-signatures.asc
     gpg --import openwall-offline-signatures.asc
-    wget https://lkrg.org/download/lkrg-1.0.0.tar.gz.sign
-   	wget https://lkrg.org/download/lkrg-1.0.0.tar.gz
-   	gpg --verify lkrg-1.0.0.tar.gz.sign lkrg-1.0.0.tar.gz
+    wget https://lkrg.org/download/lkrg-1.0.1.tar.gz.sign
+   	wget https://lkrg.org/download/lkrg-1.0.1.tar.gz
+   	gpg --verify lkrg-1.0.1.tar.gz.sign lkrg-1.0.1.tar.gz
 
-    # uninstall
+    # uninstall - only if lkrg was installed previously - if not move on!
     sudo dkms remove -m lkrg/0.9.9 --all
 
     # Installing using DKMS
-    sudo tar -xzf lkrg-1.0.0.tar.gz -C /usr/src/
-    sudo apt update -y
-    sudo apt install dkms openssl   # kernel-devel - does not exist in repo
-    sudo dkms add -m lkrg -v 1.0.0
-    sudo dkms build -m lkrg -v 1.0.0
-    sudo dkms install -m lkrg -v 1.0.0
+    sudo tar -xzf lkrg-1.0.1.tar.gz -C /usr/src/
+    sudo apt update -y && sudo apt-get install make gcc gawk libelf-dev linux-headers-$(uname -r)
+    sudo apt install dkms openssl                         # kernel-devel - does not exist in repo
+    sudo dkms add -m lkrg -v 1.0.1
+    sudo dkms build -m lkrg -v 1.0.1
+    sudo dkms install -m lkrg -v 1.0.1
     
     sudo dkms status
     sudo systemctl start lkrg
