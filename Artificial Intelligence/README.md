@@ -96,6 +96,7 @@ Table of content
 - [Llamacoder](https://github.com/Nutlope/llamacoder) - Open source Claude Artifacts – built with Llama 3.1 405B
 - [Open-lovable](https://github.com/mendableai/open-lovable) - 🔥 Clone and recreate any website as a modern React app in seconds
 - [Octogen](https://github.com/dbpunk-labs/octogen) - Octogen is an Open-Source Code Interpreter Powered by GPT3.5/4 and Codellama 
+- [shipvet](https://bradley0710.github.io/shipvet/) - Zero-dependency, MIT-licensed local pre-ship security scanner (CLI & MCP server) for AI-generated codebases that detects secrets, hallucinated packages across 7 ecosystems, unsafe MCP configs, and hidden Unicode prompt injection.
 - [Tabby](https://github.com/TabbyML/tabby) - Self-hosted AI coding assistant 
 
 ## Face / Emotions
