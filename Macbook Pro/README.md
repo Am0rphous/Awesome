@@ -272,6 +272,7 @@ brew analytics off
   
   ### Office Tools
   - [Craft](https://www.craft.do/) - A fresh take on documents.
+  - [Plainsay](https://plainsay.app) - MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit & NVIDIA Parakeet TDT v3.
   - [TmpNote](https://github.com/buddax2/tmpNote) - Yet another simple notes app. [AppStore](https://apps.apple.com/us/app/tmpnote/id1293664761?l=ru&ls=1&mt=12)
   - [Tyke.app](https://tyke.app/) - A little bit of scratch paper 📝 that lives on your Mac menu bar.
   - Presentation
