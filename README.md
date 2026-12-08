@@ -299,7 +299,8 @@ Communicate clearly <br>
     - [Jitsi-meet-electron](https://github.com/jitsi/jitsi-meet-electron) - Jitsi Meet desktop application powered by :electron:
     - [Set Up Jibri for Jitsi Recording/Streaming](https://nerdonthestreet.com/s/15) - This tutorial will demonstrate how to install Jibri to add recording and streaming functionality to a Jitsi Meet server.
   - [Quiet](https://github.com/TryQuiet/quiet) - A private, p2p alternative to Slack and Discord built on Tor & IPFS [https://tryquiet.org/](https://tryquiet.org/)
-  - [https://simplex.chat/](https://simplex.chat/) - The first messenger without user IDs. Other apps have user IDs: Signal, Matrix, Session, Briar, Jami, Cwtch, etc. SimpleX does not, not even random numbers. This radically improves your privacy. 
+  - [https://simplex.chat/](https://simplex.chat/) - The first messenger without user IDs. Other apps have user IDs: Signal, Matrix, Session, Briar, Jami, Cwtch, etc. SimpleX does not, not even random numbers. This radically improves your privacy.
+    - https://forum.hackliberty.org/t/simplex-server-docker-installation-guide-smp-xftp/140/
   - [Session](https://getsession.org/) - Session is an end-to-end encrypted messenger that minimises sensitive metadata, designed and built for people who want absolute privacy and freedom from any form of surveillance. [Session Desktop](https://github.com/oxen-io/session-desktop) - Session Desktop - Onion routing based messenge. [Don’t Use Session (Signal Fork)](https://soatok.blog/2025/01/14/dont-use-session-signal-fork/)
   - [Signal](https://www.signal.org) - Supports any platform (Linux, MacOS, Windows, Android and iOS)
     - Help people in regions blocked by Signal, to circumvent blocking by running [Signal TLS Proxy](https://github.com/signalapp/Signal-TLS-Proxy) - [https://signal.org/blog/proxy-please/](https://signal.org/blog/proxy-please/)
