@@ -765,6 +765,7 @@ Communicate clearly <br>
 - [Maybe](https://github.com/maybe-finance/maybe) - Personal finance and wealth management app 
 - [OpenBBTerminal](https://github.com/OpenBB-finance/OpenBBTerminal) - Investment Research for Everyone, Anywhere.
 - [Portfolio](https://github.com/buchen/portfolio) - A simple tool to calculate the overall performance of an investment portfolio. [portfolio-performance.info](https://www.portfolio-performance.info/en/)
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers & OpenAPI 3.0.3 for Ed25519 prepaid spend-only virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and KYT crypto address screening (zero crypto-withdrawal endpoints).
 
 ## Finding Software
 - [All AWESOME Linux Applications and Tools](https://www.fossmint.com/awesome-linux-software/)
