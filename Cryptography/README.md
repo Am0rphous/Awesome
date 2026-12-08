@@ -2,6 +2,8 @@
 Kerckhoffs's principle - 'A cipher should be secure even if everything about the system, except the key, is public knowledge' 
 
 
+<br>
+
 - [Ciphey](https://github.com/Ciphey/Ciphey) - Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes
 - [CSCI-462](https://github.com/sarah-dill/CSCI-462) - Contains scripts from the class CSCI-462 Introduction to Cryptography 
 - [Cryfs](https://github.com/cryfs/cryfs) - Cryptographic filesystem for the cloud
