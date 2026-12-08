@@ -300,6 +300,7 @@ Communicate clearly <br>
     - [Set Up Jibri for Jitsi Recording/Streaming](https://nerdonthestreet.com/s/15) - This tutorial will demonstrate how to install Jibri to add recording and streaming functionality to a Jitsi Meet server.
   - [Quiet](https://github.com/TryQuiet/quiet) - A private, p2p alternative to Slack and Discord built on Tor & IPFS [https://tryquiet.org/](https://tryquiet.org/)
   - [https://simplex.chat/](https://simplex.chat/) - The first messenger without user IDs. Other apps have user IDs: Signal, Matrix, Session, Briar, Jami, Cwtch, etc. SimpleX does not, not even random numbers. This radically improves your privacy.
+    - simplex-alerter - "A FastAPI webhook bridge that forwards alerts from external services (Grafana, Sonarr/Servarr, Forgejo) into SimpleX Chat groups. Includes a dead man's switch that fires a two-stage alert when a monitored user goes silent for too long." http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/Nowhere/simplex-alerter
     - https://www.privacydefence.org/opsec/bibleprivacy/opsec/anonsimplex-server/index.html
     - https://nemental.de/simplex-without-tears-wrapped-in-onion-served-via-tor/
     - https://github.com/saschadaemgen/simplex-smp-xftp-via-tor-on-rpi-hardened
