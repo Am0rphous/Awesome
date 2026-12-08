@@ -80,6 +80,7 @@
   ```
 
 ## Various setup resources
+- https://github.com/osminogin/docker-tor-simple
 - [Multitor](https://github.com/trimstray/multitor) -  Create multiple TOR instances with a load-balancing.
 - [Nipe](https://github.com/htrgouvea/nipe) - An engine to make Tor network your default gateway 
 - [Relay Configurator](https://codeberg.org/wuemeli/tor-relay-configurator) - [https://tor-relay.dev/](https://tor-relay.dev/)
