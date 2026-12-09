@@ -1098,7 +1098,13 @@ upstream_recursive_servers:
 - [Chocolatey](https://github.com/chocolatey/choco) - Windows
 - [FlatPak](https://flatpak.org) - Linux
   - After install run `flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo` to be able to install packages.
-  ````shell
+  ```shell
+  ~/.var/app/ 
+  /var/lib/flatpak/app                                # installation path of apps
+  flatpak info --show-location <app>                  # List app path for <app>
+  flatpak info --show-location  chat.simplex.simplex  # SimpleX path
+
+  
   sudo add-apt-repository ppa:flatpak/stable -y    # Install PPA if you wish or use:
   sudo apt install flatpak                         # Install on linux
   
@@ -1115,7 +1121,7 @@ upstream_recursive_servers:
   flatpak install bitwarden              # Install bitwarden
   flatpak remove bitwarden               # Remove bitwarden
   flatpak remove com.bitwarden.desktop   # Or use whole package name
-  ````
+  ```
 - [Nimble](https://github.com/nim-lang/nimble#nimble-usage) - Package manager for the Nim programming language.
 - [Nixpkgs](https://github.com/NixOS/nixpkgs) - collection of over 60,000 software packages that can be installed with the Nix package manager [nixos.org](https://nixos.org).
 - [Pip](https://pypi.org/project/pip/) - Python package manger
