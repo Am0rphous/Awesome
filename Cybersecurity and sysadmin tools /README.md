@@ -1005,6 +1005,36 @@ upstream_recursive_servers:
     - [WireGuard installer](https://github.com/angristan/wireguard-install) - WireGuard VPN installer for Linux servers 
     - [Wireguard-macOS-LinuxVM](https://github.com/mrash/Wireguard-macOS-LinuxVM) -  Send all traffic from macOS through Wireguard running on a Linux VM.
     - [Wireguard Whitepaper](https://www.wireguard.com/papers/wireguard.pdf) - WireGuard: Next Generation Kernel Network Tunnel.
+      ```shell
+      # https://wg-easy.github.io/wg-easy/latest/examples/tutorials/caddy/
+      docker network create \
+        -d bridge \
+        --subnet 10.42.42.0/24 \
+         wg
+      
+      # https://github.com/wg-easy/wg-easy/blob/v14/How_to_generate_an_bcrypt_hash.md
+      docker run --rm ghcr.io/wg-easy/wg-easy:latest node -e "const bcrypt = require('bcryptjs'); const hash = bcrypt.hashSync('MY_SUPER_PASSWORD_HERE', 10); console.log('\'' + hash + '\'');"
+      <hash blabla hash>
+      
+      docker run -d \
+        --net wg \
+        -e WG_PORT=443 \
+        -e INSECURE=true \
+        -e WG_HOST=myurl.duckdns.org \
+        -e PASSWORD_HASH='<hash blabla hash> \
+        --name wg-easy \
+        --ip 10.42.42.42 \
+        -v ~/.wg-easy:/etc/wireguard \
+        -v /lib/modules:/lib/modules:ro \
+        -p 10.0.0.2:443:51820/udp \
+        -p 51821:51821/tcp \
+        --cap-add NET_ADMIN \
+        --cap-add SYS_MODULE \
+        --sysctl net.ipv4.ip_forward=1 \
+        --sysctl net.ipv4.conf.all.src_valid_mark=1 \
+        --restart unless-stopped \
+        ghcr.io/wg-easy/wg-easy:latest
+      ```
   - [Tailscale](https://github.com/tailscale/tailscale) - The easiest, most secure way to use WireGuard and 2FA. [Tailscale.com](https://www.tailscale.com)
   - [Tinc VPN](https://tinc-vpn.org/) - Tinc is an open-source, self-routing, mesh networking protocol and software implementation used for compressed and encrypted virtual private networks. 
     - [How to install tinc VPN on Ubuntu Linux 16.04 LTS](https://www.cyberciti.biz/faq/how-to-install-tinc-vpn-on-ubuntu-linux-16-04-to-secure-traffic/)
