@@ -410,7 +410,10 @@ Communicate clearly <br>
     - [Dash to Panel ](https://github.com/home-sweet-gnome/dash-to-panel) - An icon taskbar for the Gnome Shell. This extension moves the dash into the gnome main panel so that the application launchers and system tray are combined into a single panel, similar to that found in KDE Plasma and Windows 7+. A separate dock is no longer needed for easy access to running and favorited applications.
     - [Emoji-selector-for-gnome](https://github.com/maoschanz/emoji-selector-for-gnome) - This extension provide a popup menu with some emojis ; clicking on an emoji copies it to the clipboard.
     - [GNOME Shell Extensions](https://gitlab.gnome.org/GNOME/gnome-shell-extensions) - [wiki](https://wiki.gnome.org/Projects/GnomeShell/Extensions)
-    
+    - [gnome-display-brightness-ddcutil](https://github.com/daitj/gnome-display-brightness-ddcutil)
+      ```shell
+      #If stuck on "initializing" then enable the "Disable Display State Check" in settings.
+      ```
     - [Impatience](https://extensions.gnome.org/extension/277/impatience/) - Speed up the gnome-shell animation speed
     - [Netspeedsimplified](https://github.com/prateekmedia/netspeedsimplified) - A Net Speed extension With Loads of Customization for GNOME shell.
     - Tiling windows
