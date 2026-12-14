@@ -411,9 +411,11 @@ Communicate clearly <br>
     - [Emoji-selector-for-gnome](https://github.com/maoschanz/emoji-selector-for-gnome) - This extension provide a popup menu with some emojis ; clicking on an emoji copies it to the clipboard.
     - [GNOME Shell Extensions](https://gitlab.gnome.org/GNOME/gnome-shell-extensions) - [wiki](https://wiki.gnome.org/Projects/GnomeShell/Extensions)
     - [gnome-display-brightness-ddcutil](https://github.com/daitj/gnome-display-brightness-ddcutil)
-      ```shell
-      #If stuck on "initializing" then enable the "Disable Display State Check" in settings.
-      ```
+      - https://extensions.gnome.org/extension/2645/brightness-control-using-ddcutil/
+      - Stuck on "initializing" ->  enable the `Disable Display State Check` in bottom settings
+      - Button Location -> `System Menu`
+      - Disable `Show Display Name`
+    
     - [Impatience](https://extensions.gnome.org/extension/277/impatience/) - Speed up the gnome-shell animation speed
     - [Netspeedsimplified](https://github.com/prateekmedia/netspeedsimplified) - A Net Speed extension With Loads of Customization for GNOME shell.
     - Tiling windows
