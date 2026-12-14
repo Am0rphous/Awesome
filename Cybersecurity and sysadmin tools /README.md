@@ -1720,21 +1720,20 @@ upstream_recursive_servers:
    - Follow this: https://falco.org/docs/setup/packages/
      - Another tutorial for bigger setup with Falcosidekick + Falcosidekick-UI: https://www.devopsschool.com/tutorials/falcosidekick-on-ubuntu-complete-installation-configuration-alert-forwarding-and-troubleshooting-tutorial/
      ```shell
-     sudo mkdir /var/log/falco         # creates log folder
-     touch /var/log/falco/falco.log    # creates empty log file
-     
+     sudo mkdir /var/log/falco  &&  touch /var/log/falco/falco.log   # creates log folder and file
+    
      # nano /etc/falco/falco.yaml
      file_output:
        enabled: true
        keep_alive: false
-       filename: /var/log/falco/falco.log   # add this path
+       filename: /var/log/falco/falco.log   # add path
 
      sudo cat /etc/shadow > /dev/null          # generate an event
+     sudo systemctl enable falco-modern-bpf    # enable service at startup
      sudo service falco-modern-bpf restart
      sudo service falco-modern-bpf status
      sudo journalctl _COMM=falco -p warning       # 1
-     sudo journalctl -u falco-modern-bpf -n 50   # 2
-
+     sudo journalctl -u falco-modern-bpf -n 50    # 2
      ```
    - [ThreatMapper](https://github.com/deepfence/ThreatMapper) - Identify vulnerabilities in running containers, images, hosts and repositories.
    - [Trivy Operator](https://github.com/aquasecurity/trivy-operator) - Scanning running images, but Kubernetes specific.
