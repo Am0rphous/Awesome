@@ -483,6 +483,7 @@ Communicate clearly <br>
 
 - [30secondsofcode.org](https://www.30secondsofcode.org)
 - [appsmith](https://github.com/appsmithorg/appsmith) - Low code project to build admin panels, internal tools, and dashboards. Integrates with 15+ databases and any API.
+- [AutoCat](https://autocatsol.com/) - 176 free browser-based developer utilities and Solana analysis tools: JSON, regex, cron, checksums, PDF pages, token scans. No sign-up, nothing uploaded.
 - [Awesome Community](https://github.com/phpearth/awesome-community) - A curated list of awesome programming, development, technical support and discussion channels, groups, communities, resources and other shiny things.
 - [Awesome Design](https://github.com/gztchan/awesome-design) - Curated design resources.
   - [Awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) - A curated list of software and architecture related design patterns.
