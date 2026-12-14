@@ -754,7 +754,7 @@ Communicate clearly <br>
   - [Kindle_download_helper](https://github.com/yihong0618/Kindle_download_helper) - Download all your kindle books script. 
   - [Lucidor](https://www.lucidor.org/)
   - [Okular](https://github.com/KDE/okular) - KDE document viewer. Okular can view and annotate documents of various formats, including PDF, Postscript, Comic Book, and various image formats. It supports native PDF annotations.
-  - [Sumatra PDF](https://github.com/sumatrapdfreader/sumatrapdf) - SumatraPDF is a multi-format (PDF, EPUB, MOBI, FB2, CHM, XPS, DjVu) reader for Windows under (A)GPLv3 license, with some code under BSD license (see AUTHORS).
+    - [Sumatra PDF](https://github.com/sumatrapdfreader/sumatrapdf) - multi-format (PDF, EPUB, MOBI, FB2, CHM, XPS, DjVu) reader for Windows.
   
   ### Libraries
   - [open-slum.org](https://open-slum.org) - tracks the availability of popular shadow libraries in real time from a US-based server.
@@ -1275,7 +1275,22 @@ that works on top of your local folder of plain text files. [github](https://git
     - [**Dangerzone**](https://github.com/freedomofpress/dangerzone) - Take potentially dangerous PDFs, office documents, or images and convert them to safe PDFs
     - [PDFCraft](https://github.com/PDFCraftTool/PDFCraft) - free, privacy-focused toolkit that runs in browser. 90+ professional tools, you can edit, convert, merge, split, and secure your PDF files locally
     - [Bentopdf](https://github.com/alam00000/bentopdf) - Privacy Toolkit
-    - [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
+    - [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - **nice**
+      - https://www.stirling.com/download
+        ```shell
+        docker run -d \
+          --name stirling-pdf \
+          -p 8080:8080 \
+          -v ./stirling-data/configs:/configs \
+          -v ./stirling-data/logs:/logs \
+          -v ./stirling-data/customFiles:/customFiles \
+          -v ./stirling-data/pipeline:/pipeline \
+          -v ./stirling-data/storage:/storage \
+          -v ./stirling-data/tessdata:/usr/share/tessdata \
+          --memory 4g \
+          --restart unless-stopped \
+          docker.stirlingpdf.com/stirlingtools/stirling-pdf:latest
+        ```
 
     - Merge pdf's on linux
       ```shell
@@ -1294,6 +1309,8 @@ that works on top of your local folder of plain text files. [github](https://git
     - [PDFTKBuilder ](http://www.angusj.com/pdftkb/) - Windows
     - [Pdfcpu](https://github.com/pdfcpu/pdfcpu) - A PDF processor written in Go.
     - [pdftotext](https://www.xpdfreader.com/pdftotext-man.html) - Portable Document Format (PDF) to text converter
+    - [Sumatra PDF](https://github.com/sumatrapdfreader/sumatrapdf) - SumatraPDF is a multi-format (PDF, EPUB, MOBI, FB2, CHM, XPS, DjVu) reader for Windows. Can edit and sign docs.
+      - https://www.sumatrapdfreader.org/docs/SumatraPDF-documentation
   - [SoftMaker Office](https://www.softmaker.com/en/softmaker-office-download) - Free for 30 days.
   - [TagSpaces](https://github.com/tagspaces/tagspaces) - TagSpaces is an offline, open source, document manager with tagging support.
   
