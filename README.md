@@ -897,9 +897,9 @@ Based on that data, you can find the most popular ones and their alternatives.
     magick image.png newimage.jpg               # Convert from png to jpg
     magick image.png -quality 90 newimage.jpg   # reduce quallity by 10%
 
-   for file in *.png; do
-       magick "$file" "${file%.png}.jpg"       # Auto convert every png file
-   done
+    for file in *.png; do
+        magick "$file" "${file%.png}.jpg"       # Auto convert every png file
+    done
     ```
 
   - [InkScape](https://inkscape.org) - A powerful, free design tool.
