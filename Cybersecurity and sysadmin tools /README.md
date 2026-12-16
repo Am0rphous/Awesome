@@ -794,6 +794,9 @@ lsscsi                          #Print SCSI Devices Info
 
 #### GPU
 - [GreenWithEnvy](https://gitlab.com/leinardi/gwe) - GWE is a GTK system utility designed to provide information, control the fans and overclock your NVIDIA video card and graphics processor. [GreenWithEnvy as flatpak](https://flathub.org/apps/com.leinardi.gwe)
+- https://github.com/XuehaiPan/nvitop
+- https://github.com/Syllo/nvtop
+- https://github.com/psalias2006/gpu-hot
 
   
   ## Energy
