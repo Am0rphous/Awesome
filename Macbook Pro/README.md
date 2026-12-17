@@ -46,6 +46,7 @@ Table of content
 - [Awesome macOS - iCHAIT](https://github.com/iCHAIT/awesome-macOS) -  A curated list of awesome applications, softwares, tools and shiny things for macOS.
 - [Awesome-macos-commandline](https://github.com/phmullins/awesome-macos-commandline) - A curated list of awesome command-line software for macOS.
 - [Awesome macOS open source applications by  serhii-londar](https://github.com/serhii-londar/open-source-mac-os-apps)
+- [Awesome Windows to Mac](https://github.com/open-lists/awesome-windows-to-mac) - Tools that bring Windows habits to macOS for people who switched from a PC.
 - [Cmatrix](https://github.com/levithomason/cmatrix) - The original Matrix effect for your Mac terminal.
 - [Does it ARM](https://github.com/ThatGuySam/doesitarm) - 🦾 A list of reported app support for Apple Silicon and the new Apple M1 Macs.
 - [Download-BigSur](https://github.com/chris1111/Download-BigSur) - Simple macOS Appplication for downloading macOS Big Sur 11.
