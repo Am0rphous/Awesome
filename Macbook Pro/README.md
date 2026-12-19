@@ -273,6 +273,7 @@ brew analytics off
   
   ### Office Tools
   - [Craft](https://www.craft.do/) - A fresh take on documents.
+  - [echo99](https://www.echo99.app/) - Records and transcribes calls on your Mac. Search past calls, replay a sentence and turn it into a to-do.
   - [Plainsay](https://plainsay.app) - MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit & NVIDIA Parakeet TDT v3.
   - [Stenografista](https://github.com/pantafive/stenografista) - Records calls, then transcribes them, tells speakers apart and writes a summary, all on your Mac.
   - [TmpNote](https://github.com/buddax2/tmpNote) - Yet another simple notes app. [AppStore](https://apps.apple.com/us/app/tmpnote/id1293664761?l=ru&ls=1&mt=12)
