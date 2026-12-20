@@ -808,6 +808,7 @@ Based on that data, you can find the most popular ones and their alternatives.
 
 ## Games
 - [Color Genius](https://colorgenius.art/) - Free browser game that tests how well you perceive color: match RGB values across difficulty levels and compare on a leaderboard.
+- [Daily Japan Tea Map Quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz) - Free daily browser geography puzzle where players identify a mystery Japanese tea-growing prefecture across 19 regions using distance, compass direction, and harvest clues with no signup required.
 - [Games on Github](https://github.com/leereilly/games) - A list of popular/awesome video games, add-ons, maps, etc. hosted on GitHub. Any genre. Any platform. Any engine. 
 - [Tambola Tickets Generator](https://github.com/praveenpuglia/tambola-tickets) - The tambola ticket generator that does it the right way. 
 - [Wiki Trivia](https://github.com/tom-james-watson/wikitrivia) - Wikidata as a trivia card game.
