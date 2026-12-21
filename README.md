@@ -1464,6 +1464,7 @@ that works on top of your local folder of plain text files. [github](https://git
   - [Solaar](https://github.com/pwr-Solaar/Solaar) - Linux device manager for Logitech devices
 
   ### Torrents
+  - [BoltTorrent](https://github.com/Piwqust/BoltTorrent) - BitTorrent client for Windows and macOS written in Rust, with a qBittorrent-compatible Web UI.
   - [Jackett](https://github.com/Jackett/Jackett) - API Support for your favorite torrent trackers 
   - [Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
   - [qBittorrent](https://github.com/qbittorrent/qBittorrent) - qBittorrent BitTorrent client [www.qbittorrent.org](https://www.qbittorrent.org).
