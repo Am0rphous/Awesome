@@ -1,5 +1,7 @@
 # |/|/ 1 |/| |) 0 |/|/ 5
 
+- [**Win11Debloat**](https://github.com/Raphire/Win11Debloat) - nice!
+
 - [Awesome Windows](https://github.com/Awesome-Windows/Awesome) - 💻 🎉 An awesome & curated list of best applications and tools for Windows.
 
 ## Activate Windows 11 for free
