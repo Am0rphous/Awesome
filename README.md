@@ -233,7 +233,7 @@ https://github.com/Kheopsian/Hydranos
   - [Roundcube Webmail](https://github.com/roundcube/roundcubemail) - [roundcube.net](https://roundcube.net)
   - [simplelogin.io](https://simplelogin.io/) - Receive and send emails anonymously. With email aliases, you can be anonymous online and protect your inbox against spams and phishing. Open source. Made and hosted in Europe.
   - [Thunderbird](https://www.thunderbird.net)
-    - [Thunderbird Extensions](ps://addons.thunderbird.net)
+    - [Thunderbird Extensions](https://addons.thunderbird.net)
       - [DeepDark for Thunderbird](https://addons.thunderbird.net/thunderbird/addon/deepdark-for-thunderbird/?src=cb-dl-rating) - Dark mode for Thunderbird UI.
       - [Enigmail](https://addons.thunderbird.net/thunderbird/addon/enigmail/?src=cb-dl-users) - OpenPGP message encryption and authentication for Thunderbird.
       - [Expression-search-NG](https://github.com/opto/expression-search-NG) - update of Thunderbird addon ExpressionSearch/Gmail UI for TB 78 and later
