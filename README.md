@@ -1426,6 +1426,7 @@ that works on top of your local folder of plain text files. [github](https://git
 - [lz4](https://github.com/lz4/lz4) - Extremely Fast Compression algorithm.
 - [https://linuxsecurity.expert/security-tools/](https://linuxsecurity.expert/security-tools/)
 - [QR Code Generator](https://www.qr-code-generator.com/)
+- [Free Percentage Calculator](https://free-percentage-calculator.web-free.site/) - Free browser-based percentage calculator with seven modes: percent of a total, share of a total, percent change, discount, increase, VAT extraction and reverse percentage, showing the formula beside the result. No sign-up.
 
   ### DVD-ripping
   - [Asunder](http://littlesvr.ca/asunder/) - Asunder is a graphical Audio CD ripper and encoder for Linux. You can use it to save tracks from an Audio CD as any of WAV, MP3, OGG, FLAC, Opus, WavPack, Musepack, AAC, and Monkey's Audio files.
