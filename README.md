@@ -864,6 +864,7 @@ Based on that data, you can find the most popular ones and their alternatives.
   - [Personal Security Checklist](https://github.com/Lissy93/personal-security-checklist) - A curated checklist of 300+ tips for protecting digital security and privacy in 2022.
 - [KeyDrift](https://keydrift.dev) - Scans deployed HTML and JavaScript for exposed secrets while recognizing public browser credentials that should not be treated as leaks.
 - [MyIPScan VPN Leak Test](https://myipscan.net/tools/vpn-leak-test) - Free browser test that checks whether a VPN leaks the real IP through DNS, WebRTC or IPv6.
+- [OS Hardening Checklist](https://secure-os.org/os-hardening-checklist) - Free interactive checklist to harden a Windows, macOS or Linux machine (disk encryption, updates, firewall, accounts, backups). Runs in the browser, no account.
 
 ## Learning resources
 - [ bioinformatics](https://github.com/ossu/bioinformatics) - 🔬 Path to a free self-taught education in Bioinformatics! 
