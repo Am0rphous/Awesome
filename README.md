@@ -1358,6 +1358,7 @@ that works on top of your local folder of plain text files. [github](https://git
   - [Stretchly](https://github.com/hovancik/stretchly) - The break time reminder app 
   - [Termdown](https://github.com/trehn/termdown) - Countdown timer and stopwatch in your terminal
   - [Tockler](https://github.com/MayGo/tockler) - Application that tracks your time by monitoring your active windows (only titles) and idle time. 
+  - [WebSite Locker](https://websitelocker.app) - Browser extension for Chrome and Firefox that blocks distracting sites with daily time limits, three escalating lock strengths, and a local time ledger.
   - [WNR](https://github.com/RoderickQiu/wnr) - It's a time-management tool for computers. Work and rest, with wnr now. (P.S.: being fed up of my heavy study work and an private Android project, I might not be able to response quickly).
   - [Workrave](https://github.com/rcaelers/workrave) - Workrave is a program that assists in the recovery and prevention of Repetitive Strain Injury (RSI). The program frequently alerts you to take micro-pauses, rest breaks and restricts you to your daily limit.
     ### Calendars
