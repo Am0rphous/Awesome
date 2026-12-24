@@ -321,6 +321,7 @@ bro / zeek
   - [Jotti's malware scan](https://virusscan.jotti.org/)
   - [Kyspersky Viruscheck](https://opentip.kaspersky.com/)
   - [MetaDefender](https://metadefender.opswat.com/?lang=en)
+  - [ScanMalware](https://scanmalware.com/) - Free URL scanner that opens links in isolated analysis environments and checks what they load against YARA, antivirus and IDS rules and threat feeds; AI names the scam type of suspicious pages. Public scans are searchable by domain, IP, ASN, JARM or favicon hash.
   - [valkyrie.comodo.com](https://valkyrie.comodo.com) - Advanced File Analysis System.
   - [VirusTotal](https://www.virustotal.com/gui/) - Free service that analyzes suspicious files and URLs and facilitates the quick detection of viruses, worms, trojans, and all kinds of malware.
     - [VirusTotal users comments realtime monitoring](https://github.com/codeyourweb/vt_users_monitoring) - VirusTotal users comments monitoring and associated match output 
