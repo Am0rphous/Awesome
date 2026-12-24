@@ -83,7 +83,7 @@
 - [nano-node](https://github.com/nanocurrency/nano-node) - The reference Nano node (C++).
 - [nanocurrency-js](https://github.com/marvinroger/nanocurrency-js) - JavaScript library for Nano keys, addresses, blocks and unit conversion.
 - [Nault](https://github.com/Nault/Nault) - Open source, non-custodial Nano wallet for the web and desktop, with Ledger support.
-- [Blocklattice Explorer](https://blocklattice.io) - Nano block explorer: accounts, blocks, representatives.
+- [Nanexplorer](https://nanexplorer.com) - Nano block explorer: accounts and blocks.
 
 ## News
 - [cryptocurrency-news-analysis](https://github.com/CyberPunkMetalHead/cryptocurrency-news-analysis) - This python module can analyse cryptocurrency news for any number of coins given and return a sentiment. Can be easily integrated with a Trading bot to keep an eye on the news.
