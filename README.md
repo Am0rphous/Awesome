@@ -135,6 +135,7 @@ https://github.com/Kheopsian/Hydranos
 
 | Name | Description |
 | - | - |
+| [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) | A curated list of indie-built AI startups, focusing on bootstrapped, pre-seed, and angel-funded products. |
 | [Awesome Cyber Security University](https://github.com/brootware/awesome-cyber-security-university) | 🎓 Because Education should be free. Contributions welcome! 🕵️ |
 |[Awesome DevSecOps](https://github.com/devsecops/awesome-devsecops) | An authoritative list of awesome devsecops tools with the help from community experiments and contributions.|
 | [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) | Curated resources for embodied AI and robotics, including simulators, datasets, benchmarks, and hardware. |
