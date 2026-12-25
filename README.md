@@ -1110,7 +1110,7 @@ Based on that data, you can find the most popular ones and their alternatives.
     - [ awesome-linuxaudio ](https://salsa.debian.org/nodiscc/awesome-linuxaudio) - A list of software and resources for professional audio/video/live events production on Linux.
     - [Bitwig Studio](https://www.bitwig.com/)
     - [Cadmus](https://github.com/josh-richardson/cadmus) - A GUI frontend for @werman's Pulse Audio real-time noise suppression plugin
-    - [Cecilia](http://ajaxsoundstudio.com/software/cecilia/) - Cecilia is an audio signal processing environment aimed at sound designers. Cecilia mangles sound in ways unheard of. Cecilia lets you create your own GUI using a simple syntax. Cecilia comes with many original built-in modules and presets for sound effects and synthesis.
+    - [Cecilia](https://github.com/belangeo/cecilia5) - Cecilia is an audio signal processing environment aimed at sound designers. Cecilia mangles sound in ways unheard of. Cecilia lets you create your own GUI using a simple syntax. Cecilia comes with many original built-in modules and presets for sound effects and synthesis.
     - [CubicSDR](https://github.com/cjcliffe/CubicSDR) - Cross-Platform Software-Defined Radio Application. [www.cubicsdr.com](http://www.cubicsdr.com/)
     - [LMMS](https://lmms.io/) - LMMS is a free and open source (cross-platform) digital audio workstation. It includes all the basic audio editing functionalities along with a lot of advanced features.
     - [Matching](https://github.com/sergree/matchering) - Open Source Audio Matching and Mastering 
