@@ -73,6 +73,7 @@ Table of content
     - [Bug: MacBook Pro Bluetooth Audio balance keeps changing by itself](https://apple.stackexchange.com/questions/280145/macbook-pro-bluetooth-audio-balance-keeps-changing-by-itself)
   - [BlackHole](https://github.com/ExistentialAudio/BlackHole) - BlackHole is a modern macOS virtual audio driver that allows applications to pass audio to other applications with zero additional latency.
   - [Fader](https://github.com/pantafive/fader) - Menu bar mixer that sets the volume and output device for each app separately.
+  - [homebrew-chroma-audio](https://github.com/haidood/homebrew-chroma-audio) - Official MIT-licensed Homebrew Cask tap for Chroma Audio Universal macOS AUv2 and VST3 audio plugins (Apple Silicon M1 to M4 and Intel), with 5 permanently free plugins ($0), optional $5/$15 indie lifetime bundles, and published SHA-256 checksums.
 
 
 ## Network
