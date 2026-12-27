@@ -263,6 +263,7 @@ brew analytics off
 - [Klaxon](https://github.com/knowsuchagency/klaxon) - Send Mac OS (or notifiers) notifications from the terminal or Python programs.
 - [MacOS Big Sur - Replacements Icons](https://github.com/elrumo/macOS_Big_Sur_icons_replacements) -  Replacement icons for popular apps in the style of macOS Big Sur.
 - [PodcastMenu](https://github.com/insidegui/PodcastMenu) - Put Overcast on your Mac's menu bar.
+- [SnapApp](https://snapapp.im/) - Snipping tool in the style of the Windows one: drag over an area, add arrows and text, copy. Also takes scrolling screenshots. Free, with blur, redaction and OCR in Pro. `brew install --cask founden-bot/tap/snapapp`
 - [Spectacle app](https://www.spectacleapp.com/) - Move and resize windows with ease. (Important note: Spectacle is no longer being actively maintained)
   - [Spectacle Github](https://github.com/eczarny/spectacle) - Spectacle allows you to organize your windows without using a mouse.
 - [Yabai](https://github.com/koekeishiya/yabai) - yabai is a window management utility that is designed to work as an extension to the built-in window manager of macOS. yabai allows you to control your windows, spaces and displays freely using an intuitive command line interface and optionally set user-defined keyboard shortcuts using [skhd](https://github.com/koekeishiya/skhd) and other third-party software.
