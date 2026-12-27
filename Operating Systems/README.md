@@ -248,10 +248,10 @@ Considering key questions:
 
 
 # Router and Firewall
-- [Alpine](https://www.alpinelinux.org)
-- [Asuswrt-Merlin - Xwrt-Vortex (archived)](https://www.xvtx.ru/xwrt/source.htm) - [github](https://github.com/RMerl/asuswrt-merlin)
-- [Asuswrt-merlin.ng](https://github.com/RMerl/asuswrt-merlin.ng) - Third party firmware for Asus routers (newer codebase). [www.asuswrt-merlin.net](https://www.asuswrt-merlin.net)
-- 
+- [https://www.asuswrt-merlin.net](https://www.asuswrt-merlin.net/) - [(git)](https://github.com/RMerl/asuswrt-merlin.ng) - alternative firmware for Asus routers, with a special emphasis on tweaks and fixes
+- [https://www.asuswrt-merlin.net/changelog](https://www.asuswrt-merlin.net/changelog) - changelog
+- [https://gnuton.asuswrt-merlin.net](https://gnuton.asuswrt-merlin.net) - Merlin firmware for more ASUS routers.
+- (archived) [https://www.xvtx.ru/xwrt/source.htm](https://www.xvtx.ru/xwrt/source.htm) - [(git)](https://github.com/RMerl/asuswrt-merlin) - Xwrt-Vortex
   ```shell
   brctl showmacs br0
 
