@@ -35,6 +35,7 @@
 - [CoinTop](https://github.com/cointop-sh/cointop) - A fast and lightweight interactive terminal based UI application for tracking cryptocurrencies 🚀 
 
 ## Contract Analysis
+- [LASIIMOV Rug Check](https://lasiimov.com/check) - Free memecoin checker: paste a token or pair address to see liquidity, age, buy/sell split, mint authority, top-holder share and pool lock. No signup, with a keyless JSON API.
 - [Mythril](https://github.com/ConsenSys/mythril) - Security analysis tool for EVM bytecode. Supports smart contracts built for Ethereum, Hedera, Quorum, Vechain, Roostock, Tron and other EVM-compatible blockchains. 
 ### Ethereum
 - [Maian](https://github.com/ivicanikolicsg/MAIAN) - MAIAN: automatic tool for finding trace vulnerabilities in Ethereum smart contracts.
