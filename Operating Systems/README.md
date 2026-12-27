@@ -1,7 +1,4 @@
-
 # Operating systems
-
-- https://github.com/devos50/qemu-ios/
 
 
 https://github.com/arkwise/blackroolinux
@@ -225,10 +222,12 @@ Considering key questions:
 - [Alpine](https://www.alpinelinux.org) - [https://gitlab.alpinelinux.org)](https://gitlab.alpinelinux.org)
 - [Bliss OS - Android for your PC](https://blissos.org) - An Open Source OS, based on Android, that incorporates many optimizations, features, and expanded device support. And it is available for just about any Chromebook, Windows/Linux PC or tablet released in the last 4 years.
 - [Entware](https://github.com/Entware/Entware) - Ultimate repo for embedded devices. [Wiki](https://github.com/Entware/Entware/wiki)
-- [Fedora IoT](https://getfedora.org/en/iot/)
-- [LineageOS Android Distribution](https://lineageos.org) - A free and open-source operating system for various devices, based on the Android mobile platform.
-- [Ubunt Server](https://ubuntu.com)
-- [Ubuntu Touch](https://ubuntu-touch.io/get-ubuntu-touch) - terminated
+- https://getfedora.org/en/iot/
+- https://lineageos.org - A free and open-source operating system for various devices, based on the Android mobile platform.
+- Ubuntu Touch
+  - https://www.ubuntu-touch.io
+  - https://ubuntu-touch.io/get-ubuntu-touch
+- https://github.com/devos50/qemu-ios
 
 ## Phone
   - [Lomiri](https://lomiri.com)
