@@ -172,6 +172,21 @@ Considering key questions:
   - [https://www.microsoft.com/en-us/software-download/windows11](https://www.microsoft.com/en-us/software-download/windows11) - "To create a local account in Windows 11, during the setup process, you can use the command prompt by pressing Shift + F10 and typing "oobe\bypassnro" to bypass the Microsoft account requirement. Alternatively, you can disconnect from the internet when prompted, which will allow you to select the option for a local account."
   - https://www.tomshardware.com/how-to/install-windows-11-without-microsoft-account - tutorial to create a local account
   - [Tiny11builder](https://github.com/ntdevlabs/tiny11builder) - Scripts to build a trimmed-down Windows 11 image.
+    ```cmd
+    # kvm vm -> shutdown vm -> qemu-img resize /path/to/disk.qcow2 +10G
+    # cmd -> administrator
+    list disk
+    select disk 0    # there is only one big disk
+    list partition
+        Partition ###  Type              Size     Offset
+        -------------  ----------------  -------  -------
+        Partition 1    System             200 MB  1024 KB
+        Partition 2    Reserved            16 MB   201 MB
+        Partition 3    Primary             30 GB   217 MB
+        Partition 4    Recovery           900 MB    31 GB
+    select partition 4         # recovery partition
+    delete partition override  # force the deletion
+    ```
 - **Old**
   - Windows 7 - [https://archive.org/details/windows7homepremiumsp132bit]((https://archive.org/details/windows7homepremiumsp132bit)) 32-bit
     ```shell
