@@ -1,29 +1,27 @@
 # |/|/ 1 |/| |) 0 |/|/ 5
 
-- [**Win11Debloat**](https://github.com/Raphire/Win11Debloat) - nice!
-
 - [Awesome Windows](https://github.com/Awesome-Windows/Awesome) - 💻 🎉 An awesome & curated list of best applications and tools for Windows.
 
 ## Activate Windows 11 for free
 - [source](https://www.guidingtech.com/how-to-activate-windows-11-for-free/)
-```shell
-# 1. Open cmd as admin and run:   slmgr /ipk  <KEY>     using one of the following keys:
-Windows Home:        TX9XD-98N7V-6WMQ6-BX7FG-H8Q99
-Windows Home N:      3KHY7-WNT83-DGQKR-F7HPR-844BM
-Windows Pro:         W269N-WFGWX-YVC9B-4J6C9-T83GX
-Windows Pro N:       MH37W-N47XK-V7XM9-C7227-GCQG9
-Windows Education:   NW6C2-QMPVW-D7KKK-3GKT6-VCFB2
-Windows Education N: 2WH4N-8QGBV-H22JP-CT43Q-MDWWJ
-
-# Example
-slmgr /ipk 2WH4N-8QGBV-H22JP-CT43Q-MDWWJ
-
-# 2. Run:
-slmgr /skms kms.msguides.com
-
-# 3. Run
-slmgr /ato
-```
+  ```cmd
+  # 1. Open cmd as admin and run:   slmgr /ipk  <KEY>     using one of the following keys:
+  Windows Home:        TX9XD-98N7V-6WMQ6-BX7FG-H8Q99
+  Windows Home N:      3KHY7-WNT83-DGQKR-F7HPR-844BM
+  Windows Pro:         W269N-WFGWX-YVC9B-4J6C9-T83GX
+  Windows Pro N:       MH37W-N47XK-V7XM9-C7227-GCQG9
+  Windows Education:   NW6C2-QMPVW-D7KKK-3GKT6-VCFB2
+  Windows Education N: 2WH4N-8QGBV-H22JP-CT43Q-MDWWJ
+  
+  # Example
+  slmgr /ipk 2WH4N-8QGBV-H22JP-CT43Q-MDWWJ
+  
+  # 2. Run:
+  slmgr /skms kms.msguides.com
+  
+  # 3. Run
+  slmgr /ato
+  ```
 
 ## Anti-Virus and Anti-Rootkit
 - [OpenArk](https://github.com/BlackINT3/OpenArk) - OpenArk is an open source anti-rookit(ARK) tool for Windows [openark.blackint3.com](https://openark.blackint3.com).
@@ -48,7 +46,7 @@ slmgr /ato
 - [TraceWrangler - Packet Capture Toolkit](https://www.tracewrangler.com)
 
 ## Productivity
-- Auto login in VMs - https://docs.microsoft.com/en-us/sysinternals/downloads/autologon
+- Auto login - https://docs.microsoft.com/en-us/sysinternals/downloads/autologon - nice to use in VMs when frequently testing
 - [GreenShot](https://github.com/greenshot/greenshot) - Greenshot is a light-weight screenshot software tool for Windows. [https://getgreenshot.org/](https://getgreenshot.org/)
 - [PowerToys](https://github.com/microsoft/PowerToys) - Windows system utilities to maximize productivity. PowerShell/CMD `winget install Microsoft.PowerToys --source winget`
 - [WinDirStat](https://windirstat.net/) - Visualize big files on any harddisk. Very helpful when the disk is running low on space.
@@ -89,8 +87,10 @@ slmgr /ato
 #### BIOS / UEFI / Bootloaders
 - [Quibble](https://github.com/maharmstone/quibble) - the custom Windows bootloader 
 
-### Privacy
+### Privacy & debloating
+- [**Win11Debloat**](https://github.com/Raphire/Win11Debloat) - nice!
 - [Windows10Debloater](https://github.com/Sycnex/Windows10Debloater) - Script/Utility/Application to debloat Windows 10, to remove Windows pre-installed unnecessary applications, stop some telemetry functions, stop Cortana from being used as your Search Index, disable unnecessary scheduled tasks, and more.
+- [**Winutil**](https://github.com/ChrisTitusTech/winutil) - **nice**
 
 ## Terminal / CMD / PowerShell
 - [Awesome Windows Command-line](https://github.com/Awesome-Windows/awesome-windows-command-line) - ◼️ Use your Windows terminal to do awesome things.
