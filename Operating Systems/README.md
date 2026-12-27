@@ -173,6 +173,7 @@ Considering key questions:
    - [https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/) - w10 vms
 - Windows 11
   - [https://www.microsoft.com/en-us/software-download/windows11](https://www.microsoft.com/en-us/software-download/windows11) - "To create a local account in Windows 11, during the setup process, you can use the command prompt by pressing Shift + F10 and typing "oobe\bypassnro" to bypass the Microsoft account requirement. Alternatively, you can disconnect from the internet when prompted, which will allow you to select the option for a local account."
+  - https://www.tomshardware.com/how-to/install-windows-11-without-microsoft-account - tutorial to create a local account
   - [Tiny11builder](https://github.com/ntdevlabs/tiny11builder) - Scripts to build a trimmed-down Windows 11 image.
 - **Old**
   - Windows 7 - [https://archive.org/details/windows7homepremiumsp132bit]((https://archive.org/details/windows7homepremiumsp132bit)) 32-bit
