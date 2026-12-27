@@ -42,7 +42,7 @@ Considering key questions:
 - [**Hacking & Security**](#hacking--security)
   - [Vulnerable VMs](#vulnerable-vms)
 - [**Other**](#other)
-  - [BIOS and Bootloaders](#bios-and-bootloaders)
+  - [Boot and BIOS](#boot--bios)
   - [Cloud](#cloud)
   - [Country Specific](#country-specific)
   - [Create Your Own Custom Linux OS](#create-your-own-custom-linux-os)
