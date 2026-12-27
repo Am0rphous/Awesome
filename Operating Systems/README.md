@@ -2,7 +2,7 @@
 # Operating systems
 
 - https://github.com/devos50/qemu-ios/
-https://seabios.org/
+
 
 https://github.com/arkwise/blackroolinux
 
@@ -356,6 +356,7 @@ Considering key questions:
   - [Site-My-Simple-OC-Themes](https://github.com/chris1111/Site-My-Simple-OC-Themes) - Site Themes OpenCore
 - [rEFInd Boot Manager](https://www.rodsbooks.com/refind/)
   - [Theming rEFInd](https://www.rodsbooks.com/refind/themes.html)
+- https://seabios.org
 
 ## Cloud
 - [OSv](http://osv.io/) - OSv is the open-source versatile modular unikernel designed to run unmodified Linux applications securely on micro-VMs in the cloud.
