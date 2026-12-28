@@ -127,6 +127,7 @@ Considering key questions:
 ## Minimal & Lightweight
 
 - [Alpine](https://alpinelinux.org/downloads/)
+  - https://github.com/netrunner01/alpine-desktop-setup
 - [Tiny Core Linux](http://tinycorelinux.net/welcome.html) - full Linux desktop in 22 MB. [downloads](https://distro.ibiblio.org/tinycorelinux/16.x/x86/release/)
 
 <br>
