@@ -186,6 +186,10 @@ Considering key questions:
         Partition 4    Recovery           900 MB    31 GB
     select partition 4         # recovery partition
     delete partition override  # force the deletion
+
+    manage-bde -info C:
+    manage-bde -resume C:   # resume bitlocker encryption
+    manage-bde -status C:   # when 100% -> disable bitlocker in settings
     ```
 - **Old**
   - Windows 7 - [https://archive.org/details/windows7homepremiumsp132bit]((https://archive.org/details/windows7homepremiumsp132bit)) 32-bit
