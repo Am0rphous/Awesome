@@ -357,6 +357,7 @@ https://github.com/Kheopsian/Hydranos
   - [Savannah](https://savannah.gnu.org/)
     #### CI/CD
     - [Earthly](https://github.com/earthly/earthly) - The effortless CI/CD framework that runs anywhere
+    - [Zipline](https://zipline.fast) - Hosted Linux runners for GitHub Actions, $0.001 per vCPU-minute with the first 12,000 free every month
     #### Wiki
     - [**Dokuwiki**](https://github.com/dokuwiki/dokuwiki) - The DokuWiki Open Source Wiki Engine
     - [OutLine](https://github.com/outline/outline) - The fastest wiki and knowledge base for growing teams. Beautiful, feature rich, and markdown compatible.
