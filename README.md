@@ -523,6 +523,7 @@ https://github.com/Kheopsian/Hydranos
 - [Vagrant](https://github.com/hashicorp/vagrant) - Vagrant is a tool for building and distributing development environments.
 - [Vite](https://github.com/vitejs/vite) - Next generation frontend tooling. It's fast!
 - [Wing](https://github.com/kbrsh/wing) - A beautiful CSS framework designed for minimalists [kbrsh.github.io](https://kbrsh.github.io/wing/).
+- [Zetrenoid](https://zetrenoid.com) - 13 free, privacy-first browser tools for CSV, Excel, JSONL, Parquet and SQLite data; no signup and files never leave the browser.
 
   ### API
   - [Apitable](https://github.com/apitable/apitable) - 🚀🎉📚 APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives.
