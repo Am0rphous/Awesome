@@ -235,6 +235,7 @@ Description: _Sentiment analysis (also known as opinion mining or emotion AI) is
 
 ## Video
 - [Democratizing Efficient Video Production for All](https://github.com/hpcaitech/Open-Sora) - Open-Sora: Democratizing Efficient Video Production for All 
+- [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with text-to-video, image-to-video, lip sync, and developer API/SDKs.
 - [Rerender A Video](https://github.com/williamyang1991/Rerender_A_Video) - Rerender A Video: Zero-Shot Text-Guided Video-to-Video Translation 
 
 ### Documentaries
