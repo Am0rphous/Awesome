@@ -1373,6 +1373,7 @@ that works on top of your local folder of plain text files. [github](https://git
   - [Earth](https://github.com/cambecc/earth) - a project to visualize global weather conditions. [earth.nullschool.net](https://earth.nullschool.net)
   - [HDFM](https://github.com/KYDronePilot/hdfm) - A program that displays weather and traffic maps received from NRSC-5 (HDFM) radio station.
   - [wittr.in](https://github.com/chubin/wttr.in) - ⛅ The right way to check the weather.
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound via web or MCP (https://api.traxy.ai/api/v1/mcp).
 
 ## Social Media
 - [Caprine](https://github.com/sindresorhus/caprine) - Elegant Facebook Messenger desktop app.
