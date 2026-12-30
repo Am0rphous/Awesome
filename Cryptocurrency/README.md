@@ -49,6 +49,7 @@
 - [Binance.com](https://www.binance.com/en)
   - [Telegram group: BNB Community - Norge](https://t.me/BNBNorge)
 - [bitfinex.com](https://www.bitfinex.com/)
+- [Bitpont](https://www.bitpont.com/help/ai-agents/browse-directional-swap-markets/) - Find a swap pair by network, token address and direction through the REST API or hosted MCP server.
 - [Guarda Exchange](https://guarda.com/exchange/)
 - [pancakeswap](https://exchange.pancakeswap.finance/#/swap)
 ### Norwegian
