@@ -1275,6 +1275,7 @@ that works on top of your local folder of plain text files. [github](https://git
   - [FreeOffice](https://www.freeoffice.com)
     - [Dictionaries](https://www.freeoffice.com/en/download/dictionaries)
     - [Installing FreeOffice for Linux](https://www.freeoffice.com/en/service/tips-and-tricks/linux)
+  - [Jobs Every Hour Resume Builder](https://jobseveryhour.com/resume/) - Free resume builder that runs in the browser. 31 templates, import of an old PDF or Word resume, PDF and Word download, no account and no watermark.
   - [Libre Cloud Services](https://www.opendesktop.org/)
   - [LibreOffice](https://www.libreoffice.org) - [Extensions](https://extensions.libreoffice.org)
   - [OnlyOffice](https://www.onlyoffice.com) - Office productivity suite. [Flatpak](https://flathub.org/apps/details/org.onlyoffice.desktopeditors)
