@@ -1203,6 +1203,7 @@ Based on that data, you can find the most popular ones and their alternatives.
 - Mouse & keyboard sharing via LAN
   - [Deskflow](https://github.com/deskflow/deskflow) - share mouse and keyboard between computers on Windows, macOS and Linux. `flatpak install deskflow` [flatpak](https://flathub.org/en/apps/org.deskflow.deskflow)
   - [Lan-mouse](https://github.com/feschber/lan-mouse) - mouse & keyboard sharing via LAN
+  - [Floe](https://github.com/jollaman999/floe) - low-latency KVM built for high polling rate mice. Share one mouse and keyboard between Windows, macOS and Linux computers, with clipboard and file drag across the screen edge.
   - [Input-leap](https://github.com/input-leap/input-leap) - Open-source KVM software - **not maintained anymore**
     - [Barrier [NOT maintained anymore]](https://github.com/debauchee/barrier) - Share your mouse and keyboard between computers. _Barrier is software that mimics the functionality of a KVM switch, which historically would allow you to use a single keyboard and mouse to control multiple computers by physically turning a dial on the box to switch the machine you're controlling at any given moment._
     - [Barrier doc](https://github.com/debauchee/barrier/tree/master/doc)
