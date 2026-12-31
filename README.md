@@ -1176,6 +1176,7 @@ Based on that data, you can find the most popular ones and their alternatives.
 ## Productivity Tools
 - Application Launchers
   - [Albert Launcher](https://github.com/albertlauncher/albert) - A fast and flexible keyboard launcher. [Homepage](https://albertlauncher.github.io/)
+  - [Niwcast](https://github.com/RMoura98/niwcast) - Keyboard launcher for Windows with app search, a calculator, clipboard history, emoji and quicklinks. [Homepage](https://rmoura98.github.io/niwcast-website/)
   - [Ulauncher](https://github.com/Ulauncher/Ulauncher) - Feature rich application Launcher for Linux 
 - [coggle.it](https://coggle.it)
 - [CopyQ](https://github.com/hluk/CopyQ) - Clipboard manager with advanced features.
