@@ -1457,6 +1457,7 @@ upstream_recursive_servers:
   - [ink-box](https://github.com/sindresorhus/ink-box) - Styled box component for Ink.
 - [CANalyse](https://github.com/KartheekLade/CANalyse) - A tool to analyze log files!
 - [Carbonyl](https://github.com/fathyb/carbonyl) - Chromium running inside your terminal
+- [Crontab Line Checker](https://heartbell.dev/cron-job-not-running?ref=am0rphous-awesome) - Paste a crontab line to see what it means, its next 5 runs and why it may not run (unescaped %, PATH, relative paths, CRLF). Free, runs in the browser.
 
 - [Plz-cli](https://github.com/m1guelpf/plz-cli#usage) - Copilot for your terminal
 - [Cross-platform-terminal-characters](https://github.com/ehmicky/cross-platform-terminal-characters) - All the characters that work on most terminals and most operating systems.
