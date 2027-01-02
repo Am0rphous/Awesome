@@ -273,6 +273,7 @@ brew analytics off
   
   ### Office Tools
   - [Craft](https://www.craft.do/) - A fresh take on documents.
+  - [Leafspan](https://moretea-lab.tech/en/leafspan/) - Local-first native macOS/iOS Markdown notes and PDF annotation workspace with plain `.md` files and page-anchored backlinks. [AppStore](https://apps.apple.com/app/id6831932674)
   - [Plainsay](https://plainsay.app) - MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit & NVIDIA Parakeet TDT v3.
   - [Stenografista](https://github.com/pantafive/stenografista) - Records calls, then transcribes them, tells speakers apart and writes a summary, all on your Mac.
   - [TmpNote](https://github.com/buddax2/tmpNote) - Yet another simple notes app. [AppStore](https://apps.apple.com/us/app/tmpnote/id1293664761?l=ru&ls=1&mt=12)
