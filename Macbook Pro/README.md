@@ -117,6 +117,7 @@ ps axu | grep "/bin/tor"
 - [DiskUtilityUnhide](https://github.com/jacklukem/DiskUtilityUnhide) - to show all hidden EFIs and any APFS subvolumes.
 - [DisplayLink Manager Graphics Connectivity](https://www.synaptics.com/products/displaylink-graphics/downloads/macos-connectivity-1.8?filetype=exe) - _"DisplayLink Manager is a new way to enable your DisplayLink dock, adapter or monitor on macOS platforms. It's an application that combines our latest driver with features that streamline the setup of mutliple displays up to 4K."_
 - [Eul](https://github.com/gao-sun/eul) - 🖥️ macOS status monitoring app written in SwiftUI.
+- [FineDot](https://finedot.app/) - Native Apple Silicon Mac-to-Mac remote desktop (macOS 15+) with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, selectable native IME, and direct end-to-end encrypted LAN/Tailscale connections (no account or cloud relay; unlimited free hosts, one-time $24/$59 license after 14 active trial days).
 - [HexFiend](https://github.com/HexFiend/HexFiend) - A fast and clever hex editor for macOS
 - [Java](https://www.oracle.com/java/technologies/javase-jdk15-downloads.html) - Go and download the .dmg file and follow instructions.
 - [IntelBluetoothFirmware](https://github.com/OpenIntelWireless/IntelBluetoothFirmware) - Intel Bluetooth Drivers for macOS.
